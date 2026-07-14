@@ -1,0 +1,144 @@
+{
+  "theme": "LIGHT",
+  "archetype": "4 (Swiss & High-Contrast, Premium SaaS Minimalist)",
+  "philosophy": "Less but better. Every card has a purpose. Numbers are the hero. Clean, professional, transparent.",
+  "typography": {
+    "primary_font": "Geist Sans",
+    "secondary_font": "Geist Mono",
+    "headings": {
+      "h1": "text-4xl sm:text-5xl font-semibold tracking-tight text-gray-900",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight text-gray-900",
+      "h3": "text-xl font-medium tracking-tight text-gray-900"
+    },
+    "body": "text-base font-normal leading-relaxed text-gray-600",
+    "kpi_numbers": "text-4xl sm:text-5xl font-semibold tracking-tight tabular-nums text-gray-900",
+    "labels": "text-xs font-medium tracking-widest uppercase text-gray-500",
+    "instructions_to_main_agent": "Install Geist font via @fontsource/geist-sans and @fontsource/geist-mono. Apply font-sans globally."
+  },
+  "color_palette": {
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#FAFAFA",
+      "tertiary": "#F4F4F5"
+    },
+    "text": {
+      "primary": "#0A0A0A",
+      "secondary": "#71717A",
+      "tertiary": "#A1A1AA",
+      "inverted": "#FFFFFF"
+    },
+    "accent": {
+      "edibee_yellow": "#F5A623",
+      "edibee_yellow_hover": "#E1981F",
+      "edibee_yellow_light": "#FEF3C7"
+    },
+    "semantic": {
+      "success": {
+        "text": "#10B981",
+        "bg": "#ECFDF5",
+        "border": "#A7F3D0"
+      },
+      "error": {
+        "text": "#EF4444",
+        "bg": "#FEF2F2",
+        "border": "#FECACA"
+      },
+      "warning": {
+        "text": "#F59E0B",
+        "bg": "#FFFBEB",
+        "border": "#FDE68A"
+      },
+      "info": {
+        "text": "#3B82F6",
+        "bg": "#EFF6FF",
+        "border": "#BFDBFE"
+      }
+    },
+    "borders": {
+      "default": "#E4E4E7",
+      "light": "#F4F4F5"
+    }
+  },
+  "spacing_and_layout": {
+    "layout_structure": "Left Sidebar + Top Header + Main Content Area",
+    "sidebar": "w-64 fixed left-0 top-0 bottom-0 bg-[#FAFAFA] border-r border-[#E4E4E7] z-40 hidden md:flex flex-col",
+    "header": "h-16 border-b border-[#E4E4E7] bg-white/80 backdrop-blur-md sticky top-0 z-30 flex items-center px-8",
+    "main_content": "md:ml-64 p-6 md:p-8 min-h-screen bg-[#FFFFFF]",
+    "card_spacing": "p-6 sm:p-8",
+    "kpi_grid": "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6",
+    "general_grid": "grid grid-cols-1 lg:grid-cols-3 gap-6"
+  },
+  "component_styles": {
+    "cards": {
+      "base": "bg-white rounded-[20px] border border-[#E4E4E7] shadow-[0_2px_10px_rgba(0,0,0,0.02)] transition-shadow duration-200 hover:shadow-[0_4px_20px_rgba(0,0,0,0.04)]",
+      "header": "flex flex-row items-center justify-between pb-4 border-b border-[#F4F4F5]",
+      "title": "text-sm font-medium text-gray-500"
+    },
+    "buttons": {
+      "primary": "inline-flex items-center justify-center px-4 py-2 rounded-xl bg-[#F5A623] text-white hover:bg-[#E1981F] font-medium transition-colors shadow-sm",
+      "secondary": "inline-flex items-center justify-center px-4 py-2 rounded-xl bg-white border border-[#E4E4E7] text-gray-900 hover:bg-gray-50 font-medium transition-colors shadow-sm",
+      "ghost": "inline-flex items-center justify-center px-4 py-2 rounded-xl bg-transparent text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition-colors"
+    },
+    "badges": {
+      "base": "inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium"
+    },
+    "inputs": {
+      "base": "flex h-10 w-full rounded-xl border border-[#E4E4E7] bg-white px-3 py-2 text-sm placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#F5A623] focus:border-transparent transition-all"
+    },
+    "tables": {
+      "container": "w-full overflow-hidden rounded-[20px] border border-[#E4E4E7] bg-white",
+      "header": "bg-[#FAFAFA] border-b border-[#E4E4E7]",
+      "th": "px-6 py-4 text-left text-xs font-medium text-gray-500 uppercase tracking-wider",
+      "td": "px-6 py-4 whitespace-nowrap text-sm text-gray-900 border-b border-[#F4F4F5]",
+      "row": "hover:bg-[#FAFAFA]/50 transition-colors"
+    },
+    "charts": {
+      "guidance": "Use Recharts or Shadcn Charts. Clean lines, no heavy gradients. Use Edibee Yellow (#F5A623) as the primary data color, and neutral gray for secondary data. Grid lines should be very subtle (#F4F4F5). Remove outer axes lines where possible for a cleaner look."
+    }
+  },
+  "ui_states": {
+    "locked_widget": {
+      "description": "Applies to premium features that are not unlocked.",
+      "container_classes": "relative overflow-hidden group border border-[#E4E4E7] bg-white rounded-[20px]",
+      "content_classes": "opacity-40 grayscale pointer-events-none blur-[1px]",
+      "overlay_classes": "absolute inset-0 z-10 flex flex-col items-center justify-center bg-gray-50/50 cursor-pointer transition-colors hover:bg-gray-50/70",
+      "badge": "inline-flex items-center gap-2 px-4 py-2 bg-white border border-[#E4E4E7] rounded-full text-sm font-medium text-gray-900 shadow-[0_2px_10px_rgba(0,0,0,0.05)] transition-transform group-hover:scale-105",
+      "icon": "Lucide Lock icon, size 16"
+    },
+    "empty_state": {
+      "description": "Clean professional empty states when no data is present.",
+      "container": "flex flex-col items-center justify-center p-12 text-center rounded-[20px] border border-dashed border-[#E4E4E7] bg-[#FAFAFA]",
+      "icon_wrapper": "w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center mb-4 text-gray-400",
+      "title": "text-lg font-medium text-gray-900 mb-1",
+      "description_text": "text-sm text-gray-500 max-w-sm"
+    },
+    "loading_skeleton": {
+      "description": "Skeleton loaders matching the rounded-[20px] geometry.",
+      "base": "animate-pulse bg-[#F4F4F5] rounded-[20px]"
+    }
+  },
+  "visual_restrictions": {
+    "icons": "Lucide icons ONLY. NO emojis.",
+    "effects": "Avoid glassmorphism, neumorphism, heavy gradients. Shadows should be minimal, almost invisible.",
+    "borders": "Simple, thin 1px solid borders using #E4E4E7."
+  },
+  "assets": {
+    "avatars": [
+      {
+        "url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc4Mjc0Njc1MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Professional female headshot 1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc4Mjc0Njc1MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Professional male headshot 1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1607503873903-c5e95f80d7b9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc4Mjc0Njc1MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Professional female headshot 2"
+      }
+    ]
+  },
+  "testing_guidelines": {
+    "data_testid": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case."
+  }
+}
